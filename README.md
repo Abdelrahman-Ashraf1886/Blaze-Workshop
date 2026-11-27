@@ -9,8 +9,8 @@ The app is a static site. STL meshes, datasheets, build files, and calculations 
 Clone this repository and serve `dist/` over HTTP. Python 3 is sufficient. The app has no build step.
 
 ```sh
-git clone https://github.com/Abdelrahman-Ashraf1886/Blaze-Simulator.git
-cd Blaze-Simulator
+git clone https://github.com/Abdelrahman-Ashraf1886/Blaze-Workshop.git
+cd Blaze-Workshop
 python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
 
